@@ -23,5 +23,8 @@ Ctrl + Shift: Change input method.
 
 For more detail please refer to http://code.google.com/p/ibus/wiki/ReadMe .
 
+This repository is a historical snapshot. IBus development has moved to
+https://github.com/ibus/ibus , which is where the latest version lives.
+
 
 Peng Huang <shawn.p.huang@gmail.com>
